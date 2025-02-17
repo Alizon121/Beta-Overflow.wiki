@@ -277,3 +277,67 @@ Returns all questions that have been posted.
 * Error Response: Validation Errors
 * Status Code: 400
 
+
+### Create a Question
+
+Create a new question for a logged-in user.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request:
+  * Method: POST
+  * Route path: `/api/questions/`
+  * Headers: `Content-Type: application/json` 
+  * Body: 
+
+   ```json
+     {
+       "questionText": "Lorem ipsum..."
+     }
+   ```
+
+----
+
+#### Successful Response
+* Status code: 201
+* Headers: `Content-Type: application/json` 
+* Body:
+
+```json
+{
+  "id": 1,
+  "questionText": "Lorem ipsum...",
+  "createdBy": 1,
+  "createdAt: 2025-02-17 21:00:11.206364,
+  "owner": {
+     "firstName": "Demo",
+     "lastName": "User",
+     "email": "demo@aa.io"
+     }
+}
+```
+
+* Error Response: Validation Error
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "No question provided"
+}
+
+* Error Response: Validation Error
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "Please provide a question with at least 25 characters"
+}
+
