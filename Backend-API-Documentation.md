@@ -249,8 +249,8 @@ Questions: [
        id: 1,
        questionText: "lorem ipsum...",
        createdBy: 1,
-       createdAt: 2025-02-17 21:00:11.206364
-       updatedAt: 2025-02-17 21:00:11.206364
+       createdAt: 2025-02-17 21:00:11.206364,
+       updatedAt: 2025-02-17 21:00:11.206364,
        owner: {
            firstName: "Demo",
            lastName:  "User",
@@ -275,13 +275,13 @@ Questions: [
 
 Creates a new question
 
-*Require Authentication: true  
-*Require Proper Authorization: Only logged-in users can create expenses.  
-*Request
-*Method: `POST`  
-  *Route path: `/api/questions/`  
-  *Headers: `Content-Type: application/json`  
-  *Body: 
+* Require Authentication: true  
+* Require Proper Authorization: Only logged-in users can create expenses.  
+* Request
+* Method: `POST`  
+  * Route path: `/api/questions/`  
+  * Headers: `Content-Type: application/json`  
+  * Body: 
 
 ```json
     {
@@ -291,16 +291,16 @@ Creates a new question
 
 #### Successful Response
 
-*Status Code: `201`  
-*Headers:`Content-Type: application/json`  
-**Body:
+* Status Code: `201`  
+* Headers:`Content-Type: application/json`  
+* Body:
 
 ```json
   {
     id: 1,
-    commentText: "Lorem ipsum..."
+    commentText: "Lorem ipsum...",
     createdBy: 1,
-    createdAt: 2025-02-17 21:00:11.206364
+    createdAt: 2025-02-17 21:00:11.206364,
     owner: {
       firstName: "Demo",
        lastName: "User",
