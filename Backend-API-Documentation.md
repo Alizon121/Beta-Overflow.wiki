@@ -248,26 +248,84 @@ Returns all questions that have been posted
 "Questions: [
      {
        id: 1,
-       question_text: "lorem ipsum...",
-       created_by: 1,
-       created_at: 2025-02-17 21:00:11.206364
-       updated_at: 2025-02-17 21:00:11.206364
+       questionText: "lorem ipsum...",
+       createdBy: 1,
+       createdAt: 2025-02-17 21:00:11.206364
+       updatedAt: 2025-02-17 21:00:11.206364
        owner: {
-           first_name: "Demo",
-           last_name:  "User",
+           firstName: "Demo",
+           lastName:  "User",
            email: "demo@aa.io"
      },
      {
        id: 2,
-       question_text: "lorem ipsum...",
+       questionText: "lorem ipsum...",
        created_by: 5,
-       created_at: 2025-02-17 21:00:11.206364,
-       updated_at: 2025-02-17 21:00:11.206364,
+       createdAt: 2025-02-17 21:00:11.206364,
+       updatedAt: 2025-02-17 21:00:11.206364,
        owner: {
-           first_name: "Hello",
-           last_name:  "User",
+           firstName: "Hello",
+           lastName:  "User",
            email: "demo@aa.io"
      },
      }
     ]
 }
+```
+
+### Create a Question
+
+Creates a new question
+
+**Require Authentication**: true  
+**Require Proper Authorization**: Only logged-in users can create expenses.  
+**Request**  
+**Method**: `POST`  
+  **Route path**: `/api/expenses`  
+  **Headers**: `Content-Type: application/json`  
+  **Body**: 
+
+```json
+    {
+      "question_text": "Lorem ipsum..."
+    }
+    ```
+
+#### Successful Response
+
+**Status Code**: `201`  
+**Headers**:`Content-Type: application/json`  
+**Body**:
+
+```json
+
+  {
+    id: 1,
+    commentText: "Lorem ipsum..."
+    createdBy: 1,
+    createdAt: 2025-02-17 21:00:11.206364
+    owner: {
+      firstName: "Demo",
+       lastName: "User",
+        email: "demo@aa.io
+       }
+  }
+```
+
+
+### Error Response: Question text not provided
+***Status Code***: 400
+
+*** Headers:Content-Type: application/json
+*** Body:
+
+```json
+
+{
+    message: "No question provided"
+}
+```
+
+*** Error Response: Validation Errors
+*** Status Code: 400
+
