@@ -266,7 +266,6 @@ Questions: [
            firstName: "Hello",
            lastName:  "User",
            email: "demo@aa.io"
-     },
      }
     ]
 }
@@ -276,13 +275,13 @@ Questions: [
 
 Creates a new question
 
-**Require Authentication**: true  
-**Require Proper Authorization**: Only logged-in users can create expenses.  
-**Request**  
-**Method**: `POST`  
-  **Route path**: `/api/expenses`  
-  **Headers**: `Content-Type: application/json`  
-  **Body**: 
+*Require Authentication: true  
+*Require Proper Authorization: Only logged-in users can create expenses.  
+*Request
+*Method: `POST`  
+  *Route path: `/api/questions/`  
+  *Headers: `Content-Type: application/json`  
+  *Body: 
 
 ```json
     {
@@ -292,9 +291,9 @@ Creates a new question
 
 #### Successful Response
 
-**Status Code**: `201`  
-**Headers**:`Content-Type: application/json`  
-**Body**:
+*Status Code: `201`  
+*Headers:`Content-Type: application/json`  
+**Body:
 
 ```json
   {
