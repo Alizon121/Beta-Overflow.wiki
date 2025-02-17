@@ -298,7 +298,6 @@ Creates a new question
 **Body**:
 
 ```json
-
   {
     id: 1,
     commentText: "Lorem ipsum..."
@@ -320,7 +319,6 @@ Creates a new question
 *** Body:
 
 ```json
-
 {
     message: "No question provided"
 }
