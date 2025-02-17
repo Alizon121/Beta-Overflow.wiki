@@ -241,3 +241,33 @@ Returns all questions that have been posted
 - **Headers**:  
   - `Content-Type: application/json`  
 - **Body**: 
+
+```json
+
+{
+"Questions: [
+     {
+       id: 1,
+       question_text: "lorem ipsum...",
+       created_by: 1,
+       created_at: 2025-02-17 21:00:11.206364
+       updated_at: 2025-02-17 21:00:11.206364
+       owner: {
+           first_name: "Demo",
+           last_name:  "User",
+           email: "demo@aa.io"
+     },
+     {
+       id: 2,
+       question_text: "lorem ipsum...",
+       created_by: 5,
+       created_at: 2025-02-17 21:00:11.206364,
+       updated_at: 2025-02-17 21:00:11.206364,
+       owner: {
+           first_name: "Hello",
+           last_name:  "User",
+           email: "demo@aa.io"
+     },
+     }
+    ]
+}
