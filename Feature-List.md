@@ -1,0 +1,11 @@
+Questions
+1. Users should be able to view all questions asked.
+2. Users should be able to create a new question.
+3. Users should be able to update questions they created.
+4. Users should be able to delete questions they created.
+
+Answers/Comments
+1. Users should be able to view all comments on a question.
+2. Users should be able to create new comments on a question.
+3. Users should be able to update their comments.
+4. Users should be able to delete their comments.
