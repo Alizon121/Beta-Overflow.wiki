@@ -243,9 +243,8 @@ Returns all questions that have been posted
 - **Body**: 
 
 ```json
-
 {
-"Questions: [
+Questions: [
      {
        id: 1,
        questionText: "lorem ipsum...",
@@ -287,7 +286,7 @@ Creates a new question
 
 ```json
     {
-      "question_text": "Lorem ipsum..."
+      questionText: "Lorem ipsum..."
     }
     ```
 
