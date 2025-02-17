@@ -328,6 +328,7 @@ Create a new question for a logged-in user.
 {
   "message": "No question provided"
 }
+```
 
 * Error Response: Validation Error
 * Status code: 400
@@ -340,4 +341,54 @@ Create a new question for a logged-in user.
 {
   "message": "Please provide a question with at least 25 characters"
 }
+```
 
+### Delete a Question
+* Deletes a specific question created by the current user.
+
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: DELETE
+  * Route Path: `api/questions/:id`
+  * Body: None
+
+#### Successful Response
+
+* Status Code: 200
+* Headers: `Content-Type: application/json`
+* Body:
+
+```json
+{
+"message": "Question successfully deleted"
+}
+```
+
+#### Error Response: Validation Error (Expense Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Question could not be found"
+}
+```
+
+---
+
+### Update a Question
+* Update a question that has already been posted
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: UPDATE
+  * Route Path: `api/questions/:id`
+  * Body:
+
+```json
+{
+"questionText": "Loremipsum..."
+}
+```
+
+#### Successful Response
