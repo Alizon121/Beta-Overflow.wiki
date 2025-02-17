@@ -221,107 +221,59 @@ Creates a new user, logs them in as the current user, and returns the current us
 ---
 
 
+
 ## Question Routes
 
 ### Get All Questions
 
-Returns all questions that have been posted
+Returns all questions that have been posted.
 
-* **Require Authentication**: false
-* **Require Authorization**: false
+* **Require Authentication**: false  
+* **Require Authorization**: false  
 
-* **Request**  
-  - **Method**: GET  
-  - **Route path**: `/api/questions/`
+#### **Request**  
+  - **Method**: `GET`  
+  - **Route path**: `/api/questions/`  
   - **Body**: None  
 
-#### Successful Response
+#### **Successful Response**
 
 - **Status Code**: `200`  
 - **Headers**:  
   - `Content-Type: application/json`  
-- **Body**: 
+- **Body**:  
 
 ```json
 {
-Questions: [
-     {
-       id: 1,
-       questionText: "lorem ipsum...",
-       createdBy: 1,
-       createdAt: 2025-02-17 21:00:11.206364,
-       updatedAt: 2025-02-17 21:00:11.206364,
-       owner: {
-           firstName: "Demo",
-           lastName:  "User",
-           email: "demo@aa.io"
-     },
-     {
-       id: 2,
-       questionText: "lorem ipsum...",
-       created_by: 5,
-       createdAt: 2025-02-17 21:00:11.206364,
-       updatedAt: 2025-02-17 21:00:11.206364,
-       owner: {
-           firstName: "Hello",
-           lastName:  "User",
-           email: "demo@aa.io"
-     }
-    ]
-}
-```
-
-### Create a Question
-
-Creates a new question
-
-* Require Authentication: true  
-* Require Proper Authorization: Only logged-in users can create expenses.  
-* Request
-* Method: `POST`  
-  * Route path: `/api/questions/`  
-  * Headers: `Content-Type: application/json`  
-  * Body: 
-
-```json
+  "questions": [
     {
-      questionText: "Lorem ipsum..."
+      "id": 1,
+      "questionText": "lorem ipsum...",
+      "createdBy": 1,
+      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "owner": {
+        "firstName": "Demo",
+        "lastName": "User",
+        "email": "demo@aa.io"
+      }
+    },
+    {
+      "id": 2,
+      "questionText": "lorem ipsum...",
+      "createdBy": 5,
+      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "owner": {
+        "firstName": "Hello",
+        "lastName": "User",
+        "email": "demo@aa.io"
+      }
     }
-    ```
-
-#### Successful Response
-
-* Status Code: `201`  
-* Headers:`Content-Type: application/json`  
-* Body:
-
-```json
-  {
-    id: 1,
-    commentText: "Lorem ipsum...",
-    createdBy: 1,
-    createdAt: 2025-02-17 21:00:11.206364,
-    owner: {
-      firstName: "Demo",
-       lastName: "User",
-        email: "demo@aa.io
-       }
-  }
-```
-
-
-### Error Response: Question text not provided
-***Status Code***: 400
-
-*** Headers:Content-Type: application/json
-*** Body:
-
-```json
-{
-    message: "No question provided"
+  ]
 }
 ```
 
-*** Error Response: Validation Errors
-*** Status Code: 400
+* Error Response: Validation Errors
+* Status Code: 400
 
