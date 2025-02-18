@@ -251,7 +251,7 @@ Returns all questions that have been posted.
       "questionText": "lorem ipsum...",
       "createdBy": 1,
       "createdAt": "2025-02-17T21:00:11.206364Z",
-      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:12.206364Z",
       "owner": {
         "firstName": "Demo",
         "lastName": "User",
@@ -263,7 +263,7 @@ Returns all questions that have been posted.
       "questionText": "lorem ipsum...",
       "createdBy": 5,
       "createdAt": "2025-02-17T21:00:11.206364Z",
-      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:12.206364Z",
       "owner": {
         "firstName": "Hello",
         "lastName": "User",
@@ -451,7 +451,7 @@ Returns all comments that have been posted by a specific user.
       "id": 1,
       "commentText": "lorem ipsum...",
       "createdAt": "2025-02-17T21:00:11.206364Z",
-      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T22:00:11.206364Z",
       "commentOwner": {
         "firstName": "Ricky",
         "lastName": "Bobbie",
@@ -466,7 +466,7 @@ Returns all comments that have been posted by a specific user.
       "id": 2,
       "questionText": "lorem ipsum...",
       "createdAt": "2025-02-17T21:00:11.206364Z",
-      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T23:00:11.206364Z",
       "commentOwner": {
         "firstName": "Jules",
         "lastName": "Smith",
@@ -524,7 +524,7 @@ Create a new comment.
       "id": 1,
       "commentText": "lorem ipsum...",
       "createdAt": "2025-02-17T21:00:11.206364Z",
-      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T23:00:11.206364Z",
       "commentOwner": {
         "firstName": "Ricky",
         "lastName": "Bobbie",
