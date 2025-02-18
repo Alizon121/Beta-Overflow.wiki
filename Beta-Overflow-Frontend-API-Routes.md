@@ -4,17 +4,16 @@
 This documentation details the user-facing routes for the Splitwise project, reflecting the provided wireframes and features implemented in the frontend React application.
 
 ## Landing Page
-
-    * Routes:
-        * GET "/": Display the landing page
+  * Routes:
+    * GET "/": Display the landing page
 
 ## Authentication
 ***
 
 ### Log-in
-    * Routes: 
-         * GET "/login": Display the login form.
-         * POST "/login": Authenticates a user and redirects to home page.
+  * Routes: 
+     * GET "/login": Display the login form.
+     * POST "/login": Authenticates a user and redirects to home page.
 
 ### Signup
   * Routes:
@@ -22,8 +21,8 @@ This documentation details the user-facing routes for the Splitwise project, ref
      * POST "/signup": Authenticates a user and redirects to home page.
 
 ### Logout
-    * Routes:
-      * POST "/logout": Logs a user out.
+  * Routes:
+    * POST "/logout": Logs a user out.
 
 ***
 
