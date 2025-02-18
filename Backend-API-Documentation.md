@@ -250,7 +250,7 @@ Returns all questions that have been posted.
       "id": 1,
       "questionText": "lorem ipsum...",
       "createdBy": 1,
-      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "createdAt": "2025-02-17T18:00:11.206364Z",
       "updatedAt": "2025-02-17T21:00:12.206364Z",
       "owner": {
         "firstName": "Demo",
@@ -262,7 +262,7 @@ Returns all questions that have been posted.
       "id": 2,
       "questionText": "lorem ipsum...",
       "createdBy": 5,
-      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "createdAt": "2025-02-17T16:00:11.206364Z",
       "updatedAt": "2025-02-17T21:00:12.206364Z",
       "owner": {
         "firstName": "Hello",
@@ -308,7 +308,7 @@ Create a new question for a logged-in user.
   "id": 1,
   "questionText": "Lorem ipsum...",
   "createdBy": 1,
-  "createdAt: "2025-02-17 21:00:11.206364",
+  "createdAt: "2025-02-17 11:00:11.206364",
   "owner": {
      "firstName": "Demo",
      "lastName": "User",
@@ -402,7 +402,7 @@ Create a new question for a logged-in user.
   "id": 1,
   "questionText": "Loremipsum...",
   "createdBy": 1,
-  "createdAt: "2025-02-17 21:00:11.206364",
+  "createdAt: "2025-02-17 09:00:11.206364",
   "updatedAt": "2025-02-17 23:00:11.206364",
   "owner": {
      "firstName": "Demo",
@@ -450,7 +450,7 @@ Returns all comments that have been posted by a specific user.
     {
       "id": 1,
       "commentText": "lorem ipsum...",
-      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "createdAt": "2025-02-17T08:00:11.206364Z",
       "updatedAt": "2025-02-17T22:00:11.206364Z",
       "commentOwner": {
         "firstName": "Ricky",
@@ -465,7 +465,7 @@ Returns all comments that have been posted by a specific user.
     {
       "id": 2,
       "questionText": "lorem ipsum...",
-      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "createdAt": "2025-02-17T06:00:11.206364Z",
       "updatedAt": "2025-02-17T23:00:11.206364Z",
       "commentOwner": {
         "firstName": "Jules",
@@ -523,7 +523,7 @@ Create a new comment.
   "comments":
       "id": 1,
       "commentText": "lorem ipsum...",
-      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "createdAt": "2025-02-17T04:00:11.206364Z",
       "updatedAt": "2025-02-17T23:00:11.206364Z",
       "commentOwner": {
         "firstName": "Ricky",
