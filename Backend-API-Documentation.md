@@ -308,7 +308,7 @@ Create a new question for a logged-in user.
   "id": 1,
   "questionText": "Lorem ipsum...",
   "createdBy": 1,
-  "createdAt: 2025-02-17 21:00:11.206364,
+  "createdAt: "2025-02-17 21:00:11.206364",
   "owner": {
      "firstName": "Demo",
      "lastName": "User",
@@ -365,7 +365,7 @@ Create a new question for a logged-in user.
 }
 ```
 
-#### Error Response: Validation Error (Expense Not Found)
+#### Error Response: Validation Error (Question Not Found)
 * Status code: 404
 * Body:
 ```json
@@ -392,3 +392,257 @@ Create a new question for a logged-in user.
 ```
 
 #### Successful Response
+
+* Status Code: 201
+* Headers: content-type: application/json
+* Body:
+
+```json
+{
+  "id": 1,
+  "questionText": "Loremipsum...",
+  "createdBy": 1,
+  "createdAt: "2025-02-17 21:00:11.206364",
+  "updatedAt": "2025-02-17 23:00:11.206364",
+  "owner": {
+     "firstName": "Demo",
+     "lastName": "User",
+     "email": "demo@aa.io"
+     }
+}
+```
+
+#### Error Response: Validation Error (Question Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Question could not be found"
+}
+```
+
+
+---
+
+## Comment Routes
+
+### Get All Comments
+
+Returns all comments that have been posted by a specific user.
+
+* **Require Authentication**: true  
+* **Require Authorization**: true  
+
+#### Request
+  * Method: `GET`  
+  * Route path**: `/api/comments/`  
+  * Body: None  
+
+#### Successful Response
+
+* Status Code: `200`  
+* Headers: `Content-Type: application/json`  
+  * Body:  
+
+```json
+{
+  "comments": [
+    {
+      "id": 1,
+      "commentText": "lorem ipsum...",
+      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "commentOwner": {
+        "firstName": "Ricky",
+        "lastName": "Bobbie",
+        "email": "rb@aa.io"
+      },
+      "questionOwner": {
+          "firstName": "Demo",
+          "lastName": "User",
+          "email": "demo@aa.io"
+    },
+    {
+      "id": 2,
+      "questionText": "lorem ipsum...",
+      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "commentOwner": {
+        "firstName": "Jules",
+        "lastName": "Smith",
+        "email": "js@aa.io"
+      },
+     "questionOwner": {
+          "firstName": "Demo",
+          "lastName": "User",
+          "email": "demo@aa.io"
+    },
+    }
+  ]
+}
+```
+
+#### Error Responses
+
+* Comments Not Found
+* Status Code: 404
+
+```json
+{
+     "message": "User does has not made any comments."
+}
+```
+
+### Create a Comments
+
+Create a new comment.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request:
+  * Method: POST
+  * Route path: `/api/comments/`
+  * Headers: `Content-Type: application/json` 
+  * Body: 
+
+   ```json
+     {
+       "commentText": "Lorem ipsum..."
+     }
+   ```
+
+----
+
+#### Successful Response
+* Status code: 201
+* Headers: `Content-Type: application/json` 
+* Body:
+
+```json
+{
+  "comments":
+      "id": 1,
+      "commentText": "lorem ipsum...",
+      "createdAt": "2025-02-17T21:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:11.206364Z",
+      "commentOwner": {
+        "firstName": "Ricky",
+        "lastName": "Bobbie",
+        "email": "rb@aa.io"
+      },
+      "questionOwner": {
+          "firstName": "Demo",
+          "lastName": "User",
+          "email": "demo@aa.io"
+      }
+}
+```
+
+* Error Response: Validation Error
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "No comment provided"
+}
+```
+
+* Error Response: Validation Error
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "Please provide a comment with at least 25 characters"
+}
+```
+
+### Delete a Comment
+* Deletes a specific comment created by the current user.
+
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: DELETE
+  * Route Path: `api/comments/:id`
+  * Body: None
+
+#### Successful Response
+
+* Status Code: 200
+* Headers: `Content-Type: application/json`
+* Body:
+
+```json
+{
+"message": "Comment successfully deleted"
+}
+```
+
+#### Error Response: Validation Error (Question Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Question could not be found"
+}
+```
+
+---
+
+### Update a Comment
+* Update a comment that has already been posted
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: UPDATE
+  * Route Path: `api/comments/:id`
+  * Body:
+
+```json
+{
+"commentText": "Lorem ipsum!"
+}
+```
+
+#### Successful Response
+
+* Status Code: 201
+* Headers: content-type: application/json
+* Body:
+
+```json
+{
+  "id": 1,
+  "commentText": "Lorem ipsum!",
+  "createdBy": 1,
+  "createdAt: "2025-02-17 21:00:11.206364",
+  "updatedAt": "2025-02-17 23:00:11.206364",
+  "commentOwner": {
+        "firstName": "Ricky",
+        "lastName": "Bobbie",
+        "email": "rb@aa.io"
+      },
+      "questionOwner": {
+          "firstName": "Demo",
+          "lastName": "User",
+          "email": "demo@aa.io"
+      }
+}
+```
+
+#### Error Response: Validation Error (Comment Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Comment could not be found"
+}
+```
