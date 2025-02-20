@@ -493,7 +493,7 @@ Returns all comments that have been posted by a specific user.
 }
 ```
 
-### Create a Comments
+### Create Comments
 
 Create a new comment.
 
@@ -501,7 +501,7 @@ Create a new comment.
 * Require Authorization: true
 * Request:
   * Method: POST
-  * Route path: `/api/comments/`
+  * Route path: `/api/comments/:id`
   * Headers: `Content-Type: application/json` 
   * Body: 
 
