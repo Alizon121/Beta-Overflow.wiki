@@ -646,3 +646,44 @@ Create a new comment.
 "message": "Comment could not be found"
 }
 ```
+
+
+## Saved Question Routes
+
+### Get All Saved Questions
+
+Returns all questions that have been posted.
+
+* **Require Authentication**: true  
+* **Require Authorization**: true
+
+#### **Request**  
+  - **Method**: `GET`  
+  - **Route path**: `/api/saved-questions/`  
+  - **Body**: None  
+
+#### **Successful Response**
+
+- **Status Code**: `200`  
+- **Headers**:  
+  - `Content-Type: application/json`  
+- **Body**:  
+
+```json
+{
+  "savedQuestions": [
+    {
+      "id": 1,
+      "questionId": 10,
+      "userId": 3,
+      "createdAt": "2025-02-17T18:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:12.206364Z",
+    }
+    }
+  ]
+}
+```
+
+* Error Response: Validation Errors
+* Status Code: 400
+
