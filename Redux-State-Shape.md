@@ -47,5 +47,21 @@
              "updated_at": "2022-01-24T12:00:00"
             }
        }
+    "savedQuestions": {
+        "1": {
+             "id": 1,
+             "questionId": 11,
+             "userId": 2,
+             "created_at": "2022-01-23T12:10:00",
+             "updated_at": "2022-01-24T12:00:00"
+         },
+         "2": {
+             "id": 2,
+             "questionId": 4,
+             "userId": 1,
+             "created_at": "2022-01-23T12:10:00",
+             "updated_at": "2022-01-24T12:00:00"
+         }
+    }
 }
 ```
