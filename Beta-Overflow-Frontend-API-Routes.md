@@ -45,3 +45,8 @@ This documentation details the user-facing routes for the Splitwise project, ref
      * POST "/comments/new" Creates a new comment and redirects to "/questions".
      * PUT "/comments/:id": Updates a comment.
      * DELETE "/comments/:id": Deletes a comment and redirects to "/questions"
+
+## Saved Questions
+    * GET "/saved-questions" Displays the current user's saved questions in a paginated format
+    * POST "/saved-questions/:id" Creates a saved question for current user
+    * DELETE "/saved-questions/:id" Deletes a saved question for current user
