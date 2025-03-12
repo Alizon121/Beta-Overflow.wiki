@@ -687,3 +687,86 @@ Returns all questions that have been posted.
 * Error Response: Validation Errors
 * Status Code: 400
 
+### Create Saved Question
+
+Add Saved Question.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request:
+  * Method: POST
+  * Route path: `/api/saved-questions/:id`
+  * Headers: `Content-Type: application/json` 
+  * Body: 
+
+   ```json
+     {
+       "questionId": 12
+     }
+   ```
+
+----
+
+#### Successful Response
+* Status code: 201
+* Headers: `Content-Type: application/json` 
+* Body:
+
+```json
+{
+  "savedQuestions":
+      "id": 1,
+      "questionText": "lorem ipsum...",
+      "createdAt": "2025-02-17T04:00:11.206364Z",
+      "updatedAt": "2025-02-17T23:00:11.206364Z",
+      "questionOwner": {
+          "firstName": "Demo",
+          "lastName": "User",
+          "email": "demo@aa.io"
+      }
+}
+```
+
+* Error Response: Question not found
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "Unable to locate question"
+}
+```
+
+### Delete a Saved Question
+* Deletes a saved question added by the current user.
+
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: DELETE
+  * Route Path: `api/saved-questions/:id`
+  * Body: None
+
+#### Successful Response
+
+* Status Code: 200
+* Headers: `Content-Type: application/json`
+* Body:
+
+```json
+{
+"message": "Saved question successfully deleted"
+}
+```
+
+#### Error Response: Validation Error (Question Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Saved question could not be found"
+}
+```
