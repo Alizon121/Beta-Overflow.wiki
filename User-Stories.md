@@ -119,3 +119,22 @@
 * A modal should appear asking me if I want to continue with comment deletion.
 
 * I should not be able to delete a comment if it is not mine.
+
+ # Saved Questions
+
+## GET Saved Questions
+* As a user that is logged-in, I should be able to view all saved questions.
+
+* Saved questions should be paginated and I should be able view newest saved questions first.
+
+## CREATE a Saved Question
+* As a logged-in user, I should be able to add a saved question. 
+
+* If I'm not logged-in when clicking on the "save" button, then I'm redirected to a login page.
+
+* The question should be added to "/saved-questions" after I click on "Post Question"
+
+## DELETE Question
+* As a logged-in user, I should be able to delete a saved question if "Delete" is clicked.
+
+* The "Delete" button should take me to a modal that asks me if I am sure that I want to delete a saved question.
