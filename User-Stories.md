@@ -145,9 +145,11 @@
 * As a user that is logged-in, I should be able to view all tags that are associated with a question.
 
 ## CREATE a Question Tag 
-* As a logged-in user, I should be able to add a tag to a question. 
+* As a logged-in user, I should be able to add a tag to a question at the time I create a question. 
 
-* The tag should be added to "/question/:id" after I click on "Add Tag" button
+* The tag should be added to "/question/:id" (frontend path) after I click on "Add Tag" button
 
 ## DELETE Question Tag
 * As a logged-in user, I should be able to delete a tag from my question if "x" on a tag is clicked.
+
+* The tags with an "x" should be visible on the User Questions page, which lists all of the current user's questions.
