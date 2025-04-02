@@ -138,3 +138,16 @@
 * As a logged-in user, I should be able to delete a saved question if "Delete" is clicked.
 
 * The "Delete" button should take me to a modal that asks me if I am sure that I want to delete a saved question.
+
+# Tags
+
+## GET Question Tags
+* As a user that is logged-in, I should be able to view all tags that are associated with a question.
+
+## CREATE a Question Tag 
+* As a logged-in user, I should be able to add a tag to a question. 
+
+* The tag should be added to "/question/:id" after I click on "Add Tag" button
+
+## DELETE Question Tag
+* As a logged-in user, I should be able to delete a tag from a question if "x" on a tag is clicked.
