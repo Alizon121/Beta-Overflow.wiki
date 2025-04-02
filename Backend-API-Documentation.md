@@ -770,3 +770,127 @@ Add Saved Question.
 "message": "Saved question could not be found"
 }
 ```
+
+## Tag Routes
+
+### Get Tags for a Question
+
+Returns all tags of a specific question.
+
+* **Require Authentication**: false  
+* **Require Authorization**: false
+
+#### **Request**  
+  - **Method**: `GET`  
+  - **Route path**: `/api/questions/:id/tags`  
+  - **Body**: None  
+
+#### **Successful Response**
+
+- **Status Code**: `200`  
+- **Headers**:  
+  - `Content-Type: application/json`  
+- **Body**:  
+
+```json
+{
+  "tags": [
+    {
+      "id": 1,
+      "tagName": "Tag",
+      "createdBy": 3
+      "createdAt": "2025-02-17T18:00:11.206364Z",
+      "updatedAt": "2025-02-17T21:00:12.206364Z",
+    }
+    }
+  ]
+}
+```
+
+* Error Response: Validation Errors
+* Status Code: 400
+
+### Create Tag
+
+Add Saved Question.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request:
+  * Method: POST
+  * Route path: `/api/tags/:id`
+  * Headers: `Content-Type: application/json` 
+  * Body: 
+
+   ```json
+     {
+       "questionId": 9
+     }
+   ```
+
+----
+
+#### Successful Response
+* Status code: 201
+* Headers: `Content-Type: application/json` 
+* Body:
+
+```json
+{
+  "Tags":
+      "id": 1,
+      "tagName": "lorem ipsum",
+      createdBy: 3,
+      "createdAt": "2025-02-17T04:00:11.206364Z",
+      "updatedAt": "2025-02-17T23:00:11.206364Z",
+      "question": {
+          "id": 5,
+          "questionText": "Lorem ipsum...",
+          "createdBy": 3
+      }
+}
+```
+
+* Error Response: Question not found
+* Status code: 400
+
+* Headers: `Content-Type: application/json`
+
+* Body:
+
+```json
+{
+  "message": "Unable to locate question"
+}
+```
+
+### Delete a Tag Associated with A Question
+* Deletes a tag that belongs to current user.
+
+* Require Authentication: true
+* Require Authentication: true
+* Request:
+  * Method: DELETE
+  * Route Path: `api/tags/:id`
+  * Body: None
+
+#### Successful Response
+
+* Status Code: 200
+* Headers: `Content-Type: application/json`
+* Body:
+
+```json
+{
+"message": "Question tag successfully removed"
+}
+```
+
+#### Error Response: Validation Error (Question Not Found)
+* Status code: 404
+* Body:
+```json
+{
+"message": "Question could not be found"
+}
+```
