@@ -34,6 +34,7 @@ This documentation details the user-facing routes for the Splitwise project, ref
      * POST "/questions/new" Creates a new question and redirects to "/questions".
      * PUT "/questions/:id": Updates a question.
      * DELETE "/questions/:id": Deletes a question and redirects to "/questions"
+     * GET "/tags/:id": Gets all tags for a question
 
 ***
 
