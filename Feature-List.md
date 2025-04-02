@@ -16,6 +16,6 @@ Saved Questions
 3. Users should be able to remove a question from their saved questions.
 
 Topics/Tags
-Users should be able to view all topics/tags on a question.
-Users should be able to add a topic/tag to their question(s).
-Users should be able to change or remove topics from their questions.
+1. Users should be able to view all topics/tags on a question.
+2. Users should be able to add a topic/tag to their question(s).
+3. Users should be able to change or remove topics from their questions.
