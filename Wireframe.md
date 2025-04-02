@@ -12,3 +12,5 @@
 ### Comments Page
 <img width="1410" alt="Screenshot 2025-02-18 at 10 06 28 AM" src="https://github.com/user-attachments/assets/287797a3-d670-4e69-afe3-635fe3d97838" />
 
+### Saved Questions Page
+<img width="1429" alt="Screenshot 2025-04-02 at 9 33 52 AM" src="https://github.com/user-attachments/assets/95fa4276-7a5a-42ef-a98a-63fcbeab926c" />
