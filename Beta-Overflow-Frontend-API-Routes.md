@@ -46,7 +46,17 @@ This documentation details the user-facing routes for the Splitwise project, ref
      * PUT "/comments/:id": Updates a comment.
      * DELETE "/comments/:id": Deletes a comment and redirects to "/questions"
 
+***
+
 ## Saved Questions
-    * GET "/saved-questions" Displays the current user's saved questions in a paginated format
-    * POST "/saved-questions/:id" Creates a saved question for current user
-    * DELETE "/saved-questions/:id" Deletes a saved question for current user
+   * Routes:
+     * GET "/saved-questions" Displays the current user's saved questions in a paginated format
+     * POST "/saved-questions/:id" Creates a saved question for current user
+     * DELETE "/saved-questions/:id" Deletes a saved question for current user
+
+***
+
+## Tags
+   * Routes:
+       * POST "/tags/:id" Creates a tag for a question at the time a question is created
+       * DELETE "/tags/:id" Removes a tag from a question.
