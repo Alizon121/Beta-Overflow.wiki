@@ -150,4 +150,4 @@
 * The tag should be added to "/question/:id" after I click on "Add Tag" button
 
 ## DELETE Question Tag
-* As a logged-in user, I should be able to delete a tag from a question if "x" on a tag is clicked.
+* As a logged-in user, I should be able to delete a tag from my question if "x" on a tag is clicked.
