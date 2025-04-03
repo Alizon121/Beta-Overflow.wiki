@@ -256,7 +256,12 @@ Returns all questions that have been posted.
         "firstName": "Demo",
         "lastName": "User",
         "email": "demo@aa.io"
-      }
+      },
+      "tags": {
+         "id": 1,
+         "tagName": "Tag",
+         "userId": 1
+       }
     },
     {
       "id": 2,
@@ -269,6 +274,11 @@ Returns all questions that have been posted.
         "lastName": "User",
         "email": "demo@aa.io"
       }
+   "tags": {
+         "id": 2,
+         "tagName": "Tag2",
+         "userId": 5
+       }
     }
   ]
 }
